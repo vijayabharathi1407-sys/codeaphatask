@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Responsive Image Gallery</h1>
+
+<div class="filter-buttons">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('nature')">Nature</button>
+    <button onclick="filterSelection('city')">City</button>
+    <button onclick="filterSelection('animals')">Animals</button>
+</div>
+
+<div class="gallery">
+
+    <div class="image nature">
+        <img src="./Images/Nature/1.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+
+    <div class="image city">
+        <img src="./Images/city/1.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+
+    <div class="image animals">
+        <img src="./Images/animals/1.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+
+    <div class="image nature">
+        <img src="./Images/Nature/2.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+
+    <div class="image city">
+        <img src="./Images/city/2.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+
+    <div class="image animals">
+        <img src="./Images/animals/2.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+    <div class="image nature">
+        <img src="./Images/Nature/3.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+    <div class="image city">
+        <img src="./Images/city/3.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+    <div class="image animals">
+        <img src="./Images/animals/3.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+    <div class="image nature">
+        <img src="./Images/Nature/4.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+    <div class="image city">
+        <img src="./Images/city/4.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+     <div class="image animals">
+        <img src="./Images/animals/4.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+    <div class="image nature">
+        <img src="./Images/Nature/5.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+    <div class="image city">
+        <img src="./Images/city/5.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+
+    <div class="image animals">
+        <img src="./Images/animals/5.jpg" alt="" onclick="openLightbox(this)">
+    </div>
+
+
+
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox">
+    <span class="close" onclick="closeLightbox()">&times;</span>
+
+    <button class="prev" onclick="changeImage(-1)">❮</button>
+
+    <img id="lightbox-img">
+
+    <button class="next" onclick="changeImage(1)">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
